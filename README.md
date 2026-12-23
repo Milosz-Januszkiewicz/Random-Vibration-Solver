@@ -33,6 +33,15 @@ The model assumes a rigid stop and perfectly inelastic impacts.
 
 The project is a generic engineering demonstration using synthetic input parameters. It is intended for studying vibration-induced separation and nonlinear contact dynamics, rather than predicting the performance of a specific industrial component. Experimental validation is outside the current scope.
 
+## Mechanical Model
+
+![Mechanical model](images/mechanical_model.png)
+
+## Simulation Results
+
+![Simulation results](images/simulation_results.png)
+
 ## Mathematical Documentation
 
-See [Mathematical Model] mathematical_model.pdf for a detailed description of the governing equations and numerical approach.
+[Mathematical documentation (PDF)](docs/mathematical_model.pdf)
+
